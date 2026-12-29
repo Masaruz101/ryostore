@@ -1,0 +1,81 @@
+{
+  "category": "rices",
+  "destination": "ryoku/rices/my-setup-2026-12-19",
+  "files": [
+    {
+      "destination": "fastfetch.jsonc",
+      "install": true,
+      "mode": "0644",
+      "sha256": "c2b0fd829ab1803766f254dbcfe1c95978ea2dfb92d6c1d5620afc5a77d0e323",
+      "size": 2725,
+      "source": "fastfetch.jsonc"
+    },
+    {
+      "destination": "item.toml",
+      "install": false,
+      "mode": "0644",
+      "sha256": "71e7edecc3c7ee06d2d16472d26a692587268ec9f4f35317f473c0036494ba06",
+      "size": 454,
+      "source": "item.toml"
+    },
+    {
+      "destination": "palette.json",
+      "install": true,
+      "mode": "0644",
+      "sha256": "6de11aedd7fcc46491adaf5128cd21f4c7767cce2194d48785bf6d8caff406ba",
+      "size": 1452,
+      "source": "palette.json"
+    },
+    {
+      "destination": "preview.webp",
+      "install": true,
+      "mode": "0644",
+      "sha256": "847f85982c6bc2734bca56aa80ba509e507e387ab41b61b1fcecd2356a3e78b4",
+      "size": 119808,
+      "source": "preview.webp"
+    },
+    {
+      "destination": "rice.json",
+      "install": true,
+      "mode": "0644",
+      "sha256": "344c8cae4c86433a9a750e0ea9cd32dbbd403279ff5365e2e036928e2acebe9a",
+      "size": 180467,
+      "source": "rice.json"
+    },
+    {
+      "destination": "screenshots/1.webp",
+      "install": false,
+      "mode": "0644",
+      "sha256": "9a055b36e70a93ed07f16a2e70dc3a114b117f2a667c24d6305d513a7752879e",
+      "size": 120258,
+      "source": "screenshots/1.webp"
+    },
+    {
+      "destination": "screenshots/2.webp",
+      "install": false,
+      "mode": "0644",
+      "sha256": "b63e3963d672c4f4133472d99fac6e4c53c24cb070fa6eb23cac61a0084fb001",
+      "size": 118338,
+      "source": "screenshots/2.webp"
+    },
+    {
+      "destination": "screenshots/3.webp",
+      "install": false,
+      "mode": "0644",
+      "sha256": "998c03537b3362963be5b7e07090363d0ef8f5ccec8488059a8e8f9ec1ace35d",
+      "size": 120326,
+      "source": "screenshots/3.webp"
+    },
+    {
+      "destination": "wall.mp4",
+      "install": true,
+      "mode": "0644",
+      "sha256": "a78433edf5abb838d67c340a9c800ced536fe4cae84733fcb04989422e66c9eb",
+      "size": 20269649,
+      "source": "wall.mp4"
+    }
+  ],
+  "id": "my-setup-2026-12-19",
+  "schema": 1,
+  "version": "1.0.0"
+}

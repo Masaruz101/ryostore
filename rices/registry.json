@@ -25,6 +25,31 @@
       "version": "1.0.0"
     },
     {
+      "accent": "#D95757",
+      "author": "Masaruz101",
+      "description": "It feeling like my friends sit beside me, All the time.So I so miss every moment that i have with you all. Thank you from 2026\n\nWallpaper: H1R0T0\n\nChanges your colours, windows, bar and shell, launcher, desktop widgets, wallpaper, cursor, fastfetch and lock screen. Never your keys, window rules or startup programs. You can undo it.",
+      "id": "my-setup-2026-12-19",
+      "manifest": "manifest.json",
+      "manifestSha256": "22a74c507e8adfae23407a767626a4228878051c0248f76ee16ac7c9fdfcb620",
+      "name": "My setup 2026-12-19",
+      "official": false,
+      "path": "rices/my-setup-2026-12-19",
+      "preview": "preview.webp",
+      "screenshots": [
+        "screenshots/1.webp",
+        "screenshots/2.webp",
+        "screenshots/3.webp"
+      ],
+      "summary": "It feeling like my friends sit beside me, All the time.So I so miss every moment that i have with you all.",
+      "surface": "#0B0E14",
+      "tags": [
+        "lithic",
+        "live wallpaper"
+      ],
+      "upstream": "https://github.com/Masaruz101",
+      "version": "1.0.0"
+    },
+    {
       "accent": "#83A598",
       "author": "AmogusMc1477",
       "description": "A clean monochrome dark setup built around the Obsidian color scheme and the Python island bar style. Features crisp high-contrast pills, rounded floating islands, and a minimal distraction-free layout tailored for niri.\n\nWallpaper: flxxcky wallhaven\n\nChanges your colours, windows, bar and shell, launcher, desktop widgets, terminal prompt, wallpaper, cursor, fastfetch and lock screen. Never your keys, window rules or startup programs. You can undo it.",
